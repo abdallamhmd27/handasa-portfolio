@@ -4,7 +4,7 @@ import "./showcase.css";
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://creator-portfolio-ar.handasa180.chatgpt.site"),
   icons: { icon: [{ url: "/favicon.svg?v=handasa1", type: "image/svg+xml" }, { url: "/favicon-32.png?v=handasa1", type: "image/png", sizes: "32x32" }], apple: [{ url: "/apple-touch-icon.png?v=handasa1", sizes: "180x180", type: "image/png" }] },
-  title: "عبدالله المهندس | HANDASA — Creative & Content Strategist",
+  title: "عبدالله المهندس | Abdallah Al-Mohandes — HANDASA",
   description: "اكتشف أعمال عبدالله المهندس في التصوير، كتابة الإعلانات، السرد القصصي واستراتيجية المحتوى — مشاريع حقيقية وقصص نجاح.",
   openGraph: {
     type: "website",
