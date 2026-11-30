@@ -32,3 +32,16 @@ button{font:inherit}
 :focus-visible{outline:2px solid #dba3b4;outline-offset:4px}
 main{min-width:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.site footer .footerInstagram {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding-inline: 12px;
+  border: 1px solid currentColor;
+  border-radius: 24px;
+  color: var(--cream);
+  font-size: 13px;
+}
+.site footer .footerInstagram + a { align-self: center; }
