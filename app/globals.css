@@ -33,7 +33,7 @@ button{font:inherit}
 main{min-width:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.site footer .footerInstagram {
+.site footer .footerSocial {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -44,4 +44,4 @@ main{min-width:0}
   color: var(--cream);
   font-size: 13px;
 }
-.site footer .footerInstagram + a { align-self: center; }
+.site footer .footerSocials { flex-wrap: wrap; gap: 8px; }

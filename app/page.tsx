@@ -290,13 +290,25 @@ export default function Home(){
     <section className="approachSection" id="approach"><div className="sectionIndex light">10 / PROCESS</div><div className="approachTop"><p>{t.approachK}</p><h2>{t.approachTitle}</h2><span>{t.approachIntro}</span></div><figure className="processPhoto"><img src="/abdallah-process.jpg" alt={rtl?"كواليس تجهيز موقع تصوير":"Behind the scenes of a production setup"}/><figcaption>BEHIND THE SCENES · DIRECTION IN PRACTICE</figcaption></figure><div className="steps">{t.steps.map(s=><article key={s[0]}><b>{s[0]}</b><div><h3>{s[1]}</h3><p>{s[2]}</p></div></article>)}</div></section>
     <section className="aboutSection" id="about"><div className="sectionIndex">11 / PROFILE</div><div className="aboutGrid"><figure className="portraitType"><img src="/abdallah-about.jpg" alt={rtl?"صورة عبدالله المهندس":"Portrait of Abdallah Al-Mohandes"}/><span>ABDALLAH</span><i>AL-MOHANDES</i></figure><div className="aboutText"><small>{t.aboutK}</small><h2>{t.aboutTitle}</h2><p>{t.aboutP}</p><div className="abilities">{t.abilities.map((a,i)=><span key={a}><b>{String(i+1).padStart(2,"0")}</b>{a}</span>)}</div></div></div></section>
     <section className="finalCta"><p>{t.ctaK}</p><h2>{t.ctaTitle}</h2><a href={whatsappUrl} target="_blank" rel="noreferrer">{t.email}<span>↗</span></a></section>
-    <footer><a className="wordmark" href="#top">HANDASA<span>®</span></a><p><bdi lang="ar">عبدالله المهندس</bdi> · <bdi lang="en">Abdallah Al-Mohandes</bdi> — {rtl ? "القاهرة، مصر" : "Cairo, Egypt"}</p><div><a className="footerInstagram" href="https://www.instagram.com/handasa.com_/" target="_blank" rel="noreferrer">
+    <footer><a className="wordmark" href="#top">HANDASA<span>®</span></a><p><bdi lang="ar">عبدالله المهندس</bdi> · <bdi lang="en">Abdallah Al-Mohandes</bdi> — {rtl ? "القاهرة، مصر" : "Cairo, Egypt"}</p><div className="footerSocials"><a className="footerSocial" href="https://www.instagram.com/handasa.com_/?hl=ar" target="_blank" rel="noreferrer">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
           <rect x="3" y="3" width="18" height="18" rx="5" />
           <circle cx="12" cy="12" r="4" />
           <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none" />
         </svg>
         <span>{rtl ? "إنستجرام" : "Instagram"} ↗</span>
-      </a><a href="https://www.linkedin.com/in/abdallah-al-mohandes-8b5698371/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></footer>
+      </a>
+      <a className="footerSocial" href="https://www.linkedin.com/in/abdallah-al-mohandes-8b5698371/" target="_blank" rel="noreferrer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <circle cx="5" cy="5" r="2" /><path d="M3 9h4v12H3zm6 0h4v1.6c1-1.4 2.2-2 4-2 3.1 0 4.5 2 4.5 5.6V21h-4v-6.5c0-1.9-.6-2.7-2-2.7-1.6 0-2.5 1.1-2.5 3V21H9z" />
+        </svg>
+        <span>{rtl ? "لينكدإن" : "LinkedIn"} ↗</span>
+      </a>
+      <a className="footerSocial" href="https://www.tiktok.com/@handasa.com0" target="_blank" rel="noreferrer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M16.6 1c.3 2.7 1.8 4.8 5 5v3.8a9 9 0 0 1-5-1.6v8.1a6.8 6.8 0 1 1-6-6.7v3.9a3 3 0 1 0 2.1 2.8V1z" />
+        </svg>
+        <span>{rtl ? "تيك توك" : "TikTok"} ↗</span>
+      </a></div></footer>
   </main>
 }
